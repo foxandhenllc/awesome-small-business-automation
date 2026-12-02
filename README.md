@@ -49,6 +49,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 - [Tally](https://tally.so) — simple forms with generous free tier and embeddable lead capture.
 - [Fillout](https://www.fillout.com) — polished forms with Airtable/Notion-style integrations.
 - [Google Forms](https://forms.google.com) — low-friction intake for teams already in Google Workspace.
+- [Revenue Scout](https://revenuescout.ai/connectors/google-sheets) - Maps selected social leads and their source links into an existing Google Sheet.
 - [Formspree](https://formspree.io) — developer-friendly form backend for static sites.
 - [Netlify Forms](https://www.netlify.com/platform/core/forms/) — form capture for Netlify-hosted static sites.
 - [FoxHen Form To Dashboard](https://github.com/foxandhenllc/foxhen-form-to-dashboard) — forkable pattern for turning intake into queues and metrics.
