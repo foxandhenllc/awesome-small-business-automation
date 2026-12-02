@@ -83,6 +83,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 - [Wave](https://www.waveapps.com) — accounting and invoicing for small businesses.
 - [PayPal Invoicing](https://www.paypal.com/us/business/accept-payments/invoice) — simple invoice path for broad buyer coverage.
 - [FoxHen Invoice Readiness Board](https://github.com/foxandhenllc/foxhen-invoice-readiness-board) — closeout checklist before asking for payment.
+- [Receipt Edit](https://receiptedit.com/invoice-generator) — free invoice and receipt generator with PDF download and no account required.
 
 ## Forms
 
