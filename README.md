@@ -82,6 +82,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 - [Square Invoices](https://squareup.com/us/en/invoices) — invoicing for small service businesses.
 - [Wave](https://www.waveapps.com) — accounting and invoicing for small businesses.
 - [PayPal Invoicing](https://www.paypal.com/us/business/accept-payments/invoice) — simple invoice path for broad buyer coverage.
+- [Billsmith](https://billsmith.app) — free browser invoice, estimate and receipt maker with no account, plus an iPhone app that turns a quote into an invoice in one tap.
 - [FoxHen Invoice Readiness Board](https://github.com/foxandhenllc/foxhen-invoice-readiness-board) — closeout checklist before asking for payment.
 
 ## Forms
