@@ -83,6 +83,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 - [Wave](https://www.waveapps.com) — accounting and invoicing for small businesses.
 - [PayPal Invoicing](https://www.paypal.com/us/business/accept-payments/invoice) — simple invoice path for broad buyer coverage.
 - [FoxHen Invoice Readiness Board](https://github.com/foxandhenllc/foxhen-invoice-readiness-board) — closeout checklist before asking for payment.
+- [Receipt Scope Worksheet](https://kit.chcbz.net/receipt-gap-review/workflow-invite.html#before-chasing) — free CSV template and fictional example for separating missing receipts from unclear transfers and incoming credits; no account or upload required.
 
 ## Forms
 
