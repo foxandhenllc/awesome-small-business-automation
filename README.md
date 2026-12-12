@@ -53,6 +53,8 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 - [Netlify Forms](https://www.netlify.com/platform/core/forms/) — form capture for Netlify-hosted static sites.
 - [FoxHen Form To Dashboard](https://github.com/foxandhenllc/foxhen-form-to-dashboard) — forkable pattern for turning intake into queues and metrics.
 
+Before a quote form goes live, send a test from a phone and check that the customer sees a confirmation and the request lands in the inbox someone monitors. The free [Mobile quote request checklist](https://recoverrevenue.company/resources/mobile-quote-request-checklist) walks through the test without a signup.
+
 ## Booking
 
 - [Cal.com](https://cal.com) — open scheduling platform with self-host and hosted options.
