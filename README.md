@@ -63,6 +63,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 ## CRM
 
 - [HubSpot CRM](https://www.hubspot.com/products/crm) — accessible starter CRM with a large ecosystem.
+- [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) — hosted CRM for small B2B teams to qualify leads, draft follow-ups for review, and track deals from an AI agent. Free CRM plan; some enrichment uses credits.
 - [Pipedrive](https://www.pipedrive.com) — sales pipeline tool for teams that need follow-up discipline.
 - [Twenty](https://twenty.com) — open-source CRM option for teams evaluating self-hosted workflows.
 - [Baserow](https://baserow.io) — spreadsheet-database hybrid for lightweight internal tools.
