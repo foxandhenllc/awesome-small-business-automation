@@ -209,6 +209,3 @@ MIT. See [LICENSE](LICENSE).
 - GitHub Actions build workflow runs install, typecheck, tests when present, and production build.
 - Contribution guide, roadmap, and issue templates are included for public collaboration.
 - Public-safe data policy keeps examples fictional and reviewable.
-
-- [Best IG Captions](https://bestigcaptions.com/instagram-caption-generator/) — free Instagram caption and hashtag ideas for planning social posts, 
-- [Best IG Captions](https://bestigcaptions.com/instagram-caption-generator/) — free Instagram caption and hashtag ideas for planning social posts, 
