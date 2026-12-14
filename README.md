@@ -128,6 +128,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 
 - [Notion Calendar](https://www.notion.com/product/calendar) — calendar planning for Notion users.
 - [Buffer](https://buffer.com) — social publishing queue for small teams.
+- [Best IG Captions](https://bestigcaptions.com/instagram-caption-generator/) — free Instagram caption and hashtag ideas for planning social posts, with no signup.
 - [Airtable](https://www.airtable.com) — flexible content pipeline and approval tracking.
 - [FoxHen Content Calendar Ops](https://github.com/foxandhenllc/foxhen-content-calendar-ops) — public-safe publishing operations starter.
 
