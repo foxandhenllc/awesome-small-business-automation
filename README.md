@@ -107,6 +107,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 - [Dify](https://github.com/langgenius/dify) — open-source LLM app platform.
 - [n8n](https://github.com/n8n-io/n8n) — workflow automation platform with AI and integration support.
 - [FoxHen AI Proposal Studio](https://github.com/foxandhenllc/foxhen-ai-proposal-studio) — public-safe scoping and proposal starter without live model calls.
+- [wa2agent](https://wa2agent.link) — hosted WhatsApp MCP server for finding promised quotes and appointments in selected customer chats with Instinct or Muse.
 
 ## Local SEO
 
