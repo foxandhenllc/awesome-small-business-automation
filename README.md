@@ -143,7 +143,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 - [Zapier](https://zapier.com) — broad SaaS automation platform.
 - [Make](https://www.make.com) — visual automation builder.
 - [Pipedream](https://pipedream.com) — developer-friendly workflow automation.
-- [Activepieces](https://www.activepieces.com) — open-source automation builder.
+- [Activepieces](https://www.activepieces.com) — open-source automation builder. - [Cotton for No-code Builders](https://www.heycotton.app/for/no-code-builders) — Chrome extension: show Cotton a job once on any website and it does every row, working inside Airtable, Notion, Sheets and Slack; it never sends, posts, pays or deletes on its own.
 - [Node-RED](https://nodered.org) — flow-based automation for technical teams.
 
 ## Open-source alternatives
