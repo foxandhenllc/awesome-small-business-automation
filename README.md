@@ -127,6 +127,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 ## Content calendars
 
 - [Notion Calendar](https://www.notion.com/product/calendar) — calendar planning for Notion users.
+- [Sofia](https://www.sofia-post.com/en/integrations/whatsapp) — send a photo via WhatsApp, review the suggested caption and schedule the post.
 - [Buffer](https://buffer.com) — social publishing queue for small teams.
 - [Airtable](https://www.airtable.com) — flexible content pipeline and approval tracking.
 - [FoxHen Content Calendar Ops](https://github.com/foxandhenllc/foxhen-content-calendar-ops) — public-safe publishing operations starter.
