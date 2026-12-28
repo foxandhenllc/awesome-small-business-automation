@@ -81,6 +81,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 - [Stripe Payment Links](https://stripe.com/payments/payment-links) — quick hosted checkout links.
 - [Square Invoices](https://squareup.com/us/en/invoices) — invoicing for small service businesses.
 - [Wave](https://www.waveapps.com) — accounting and invoicing for small businesses.
+- [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) — Free Etsy fee calculator for sellers: line-by-line listing, transaction, payment and Offsite Ads fees, profit and break-even price. A $100 sale keeps $90.05; a $10 digital download keeps $8.60. No sign-up.
 - [PayPal Invoicing](https://www.paypal.com/us/business/accept-payments/invoice) — simple invoice path for broad buyer coverage.
 - [FoxHen Invoice Readiness Board](https://github.com/foxandhenllc/foxhen-invoice-readiness-board) — closeout checklist before asking for payment.
 
