@@ -145,6 +145,7 @@ Open the Vite local URL from `npm run dev` to search/filter resources, save a lo
 - [Pipedream](https://pipedream.com) — developer-friendly workflow automation.
 - [Activepieces](https://www.activepieces.com) — open-source automation builder.
 - [Node-RED](https://nodered.org) — flow-based automation for technical teams.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) — compare two recorded automation runs to see which step reported a change in token use; the local example needs no provider key.
 
 ## Open-source alternatives
 
